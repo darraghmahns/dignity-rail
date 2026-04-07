@@ -1,0 +1,22 @@
+[package]
+name = "dignity-rail"
+version = "0.1.0"
+description = "Aid and voucher settlement program for Dignity Rail"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "dignity_rail"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "0.28.0"
+anchor-spl = "0.28.0"
+

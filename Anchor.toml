@@ -1,0 +1,18 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+dignity_rail = "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkgMQhgWwq6R"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[workspace]
+members = ["packages/contracts/programs/*"]
+types = "packages/contracts/target/types"
+
+[scripts]
+test = "anchor test"
+

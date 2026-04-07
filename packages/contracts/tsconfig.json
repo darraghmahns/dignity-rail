@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./tests",
+    "outDir": "./dist",
+    "types": ["node", "mocha"]
+  },
+  "include": ["tests/**/*.ts", "migrations/**/*.ts"]
+}
+
